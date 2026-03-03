@@ -31,11 +31,10 @@ function PotsPage() {
   const [isAddMoneyOpen, setIsAddMoneyOpen] = useState(false);
   const [withdrawMoneyPot, setWithdrawMoneyPot] = useState<Pot | null>(null);
   const [isWithdrawMoneyOpen, setIsWithdrawMoneyOpen] = useState(false);
-  const [hoveringButton, setHoveringButton] = useState<string | null>(null);
+ 
 
   // Calculate totals
-  const totalSaved = contextPots.reduce((sum, p) => sum + p.total, 0);
-  const totalTarget = contextPots.reduce((sum, p) => sum + p.target, 0);
+ 
 
   // Transform pots to match BudgetCard format
   const displayPots = contextPots.map((pot) => ({

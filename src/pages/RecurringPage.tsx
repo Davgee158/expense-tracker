@@ -230,9 +230,11 @@ const RecurringPage = () => {
                   type: "ordinal",
                 }).select(day);
                 const ordinalSuffixes = {
+                  zero:"th",
                   one: "st",
                   two: "nd",
                   few: "rd",
+                  many: "th",
                   other: "th",
                 };
                 const ordinalDay = day + ordinalSuffixes[ordinal];
